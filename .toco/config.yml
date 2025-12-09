@@ -1,0 +1,9 @@
+databases:
+    c33cd348-b054-4635-9971-fe80244b277c:
+        database: halo0420
+        host: 10.0.2.201
+        name: ec_website
+        password: 2OXX@0!%erCfr*52
+        port: 3306
+        type: mysql
+        user: halo0420_user
